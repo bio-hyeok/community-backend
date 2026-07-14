@@ -1,0 +1,17 @@
+node_modules/
+
+*.log
+
+.DS_Store
+
+.env
+.env.*
+!.env.example
+
+.idea/
+
+/public/image/profile/*
+!/public/image/profile/default.jpg
+
+/public/image/post/*
+!/public/image/post/.gitkeep
